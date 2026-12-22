@@ -1,202 +1,164 @@
-<div align="center">
+\<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:2563EB,50:4F46E5,100:06B6D4&text=Haroon%20Hasan&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%7C%20AI%20Product%20Builder&descAlignY=60&animation=fadeIn" />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=210&color=0:1D4ED8,50:4F46E5,100:0891B2&text=Haroon%20Hasan&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%7C%20AI%20Product%20Builder&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=210\&color=0:1D4ED8,50:4F46E5,100:0891B2\&text=Haroon%20Hasan\&fontSize=52\&fontColor=ffffff\&fontAlignY=38\&desc=AI%20Engineer%20%7C%20AI%20Product%20Builder\&descAlignY=60\&animation=fadeIn)" />
 
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=Building+AI-powered+applications;Exploring+GenAI+%26+Agentic+AI;Turning+ideas+into+real-world+products;Learning.+Building.+Innovating." />
-</a>
+\<br/>
 
-<br/>
+\<img src="[https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=Building+Intelligent+AI+Applications;Exploring+GenAI+%26+Agentic+AI;Turning+Ideas+Into+Real+Products;Learning.+Building.+Innovating](https://readme-typing-svg.demolab.com?font=Inter\&weight=500\&size=20\&duration=3000\&pause=1000\&color=2563EB\&center=true\&vCenter=true\&width=650\&lines=Building+Intelligent+AI+Applications;Exploring+GenAI+%26+Agentic+AI;Turning+Ideas+Into+Real+Products;Learning.+Building.+Innovating)." />
 
-<a href="https://github.com/haroon-hasan110">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/haroon-hasan-b32b07375/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://haroon-portfolio-zxqd.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+\<br/>\<br/>
+
+\<a href="[https://github.com/haroon-hasan110](https://github.com/haroon-hasan110)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/haroon-hasan-b32b07375/](https://www.linkedin.com/in/haroon-hasan-b32b07375/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://haroon-portfolio-zxqd.vercel.app/](https://haroon-portfolio-zxqd.vercel.app/)"> \<img src="[https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge\&logo=vercel\&logoColor=white)"/> \</a>
 
 📍 Mumbai, India
 
+\</div>
+
+---
+
+<h2 align="center">👋 About Me</h2>
+
+<p align="center">
+I'm <b>Haroon Hasan</b>, an AI & Machine Learning student and AI Product Builder from Mumbai.
+<br/><br/>
+I enjoy building practical applications, experimenting with emerging technologies,
+and exploring how artificial intelligence can solve real-world problems.
+</p>
+
+<div align="center">
+
+🎓 B.Sc. Artificial Intelligence & Machine Learning
+
+🤖 Generative AI & Agentic AI
+
+🚀 AI-powered Applications & Products
+
+🧠 LLMs & AI Automation
+
+🔬 AI Research & Open Source
+
 </div>
 
----
-
-## 👨‍💻 About Me
-
-Hey! I'm **Haroon Hasan**, an Artificial Intelligence & Machine Learning student, AI product builder and aspiring AI Engineer.
-
-I enjoy experimenting with emerging technologies and turning ideas into practical applications.
-
-- 🎓 B.Sc. Artificial Intelligence & Machine Learning student.
-- 🤖 Interested in Generative AI and Agentic AI.
-- 🚀 Building AI-powered applications and products.
-- 🧠 Exploring LLMs, AI automation and intelligent systems.
-- 🔬 Interested in AI research and open-source development.
-
----
-
-## 🛠️ Tech Stack & Technologies
+## 🛠️ Tech Stack
 
 ### 💻 Programming Languages
 
-<p align="left">
-  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" width="48"/></a>
-  <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" width="48"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" width="48"/></a>
-  <a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" width="48"/></a>
-</p>
-
-| Python | TypeScript | JavaScript | C++ |
-|:---:|:---:|:---:|:---:|
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=python,ts,js,cpp&theme=light](https://skillicons.dev/icons?i=python,ts,js,cpp\&theme=light)" /> \</p>
 
 ### 🎨 Frontend Development
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind" />
-</p>
-
-| HTML5 | CSS3 | React | Tailwind CSS |
-|:---:|:---:|:---:|:---:|
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind,vite&theme=light](https://skillicons.dev/icons?i=html,css,react,tailwind,vite\&theme=light)" /> \</p>
 
 ### ⚙️ Backend & Database
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,supabase" />
-</p>
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,supabase&theme=light](https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,supabase\&theme=light)" /> \</p>
 
-| Node.js | Express.js | Supabase | REST APIs |
-|:---:|:---:|:---:|:---:|
+### 🤖 AI / ML & Generative AI
 
-### 🤖 AI & Machine Learning
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Machine%20Learning-Basic-2563EB?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/AI%20Agents-Basic-6366F1?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LangChain-Basic-1C9B63?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Ollama-Basic-black?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-Hands--on-orange?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Model%20Evaluation-Basic-blue?style=for-the-badge"/>
-</p>
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=python&theme=light](https://skillicons.dev/icons?i=python\&theme=light)" /> \&nbsp; \<img src="[https://img.shields.io/badge/LangChain-1C9B63?style=flat-square&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C9B63?style=flat-square\&logo=langchain\&logoColor=white)" /> \&nbsp; \<img src="[https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white](https://img.shields.io/badge/Ollama-000000?style=flat-square\&logo=ollama\&logoColor=white)" /> \&nbsp; \<img src="[https://img.shields.io/badge/AI%20Agents-6366F1?style=flat-square](https://img.shields.io/badge/AI%20Agents-6366F1?style=flat-square)" /> \&nbsp; \<img src="[https://img.shields.io/badge/Prompt%20Engineering-EA580C?style=flat-square](https://img.shields.io/badge/Prompt%20Engineering-EA580C?style=flat-square)" /> \&nbsp; \<img src="[https://img.shields.io/badge/RAG-2563EB?style=flat-square](https://img.shields.io/badge/RAG-2563EB?style=flat-square)" /> \</p>
 
 ### 🔧 Developer Tools & Platforms
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,vercel" />
-</p>
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,vercel&theme=light](https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,vercel\&theme=light)" /> \</p>
 
-| Git | GitHub | Docker | Linux | VS Code | Postman | Vercel |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-
-<p>
-  <img src="https://img.shields.io/badge/n8n-Automation-EA4B71?style=flat-square&logo=n8n"/>
-  <img src="https://img.shields.io/badge/Google%20Colab-Development-F9AB00?style=flat-square&logo=googlecolab"/>
-  <img src="https://img.shields.io/badge/Kaggle-Learning-20BEFF?style=flat-square&logo=kaggle"/>
-  <img src="https://img.shields.io/badge/Ollama-Local%20AI-black?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Render-Deployment-46E3B7?style=flat-square&logo=render"/>
-</p>
+\<p align="left"> \<img src="[https://img.shields.io/badge/Google%20Antigravity-4285F4?style=flat-square](https://img.shields.io/badge/Google%20Antigravity-4285F4?style=flat-square)" /> \<img src="[https://img.shields.io/badge/GitHub%20Copilot-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub%20Copilot-181717?style=flat-square\&logo=github)" /> \<img src="[https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square\&logo=n8n)" /> \<img src="[https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square\&logo=googlecolab)" /> \<img src="[https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square\&logo=kaggle)" /> \<img src="[https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render](https://img.shields.io/badge/Render-46E3B7?style=flat-square\&logo=render)" /> \</p>
 
 ---
 
-## 🔭 Currently Exploring
+## 🔭 Areas of Interest
 
-<table>
-<tr>
-<td width="50%">
+\<table> \<tr> \<td width="50%" valign="top">
 
 ### 🤖 Agentic AI
-Exploring intelligent agents and multi-agent workflows.
 
-</td>
-<td width="50%">
+Exploring intelligent agents, autonomous workflows and multi-agent systems.
 
-### 🧠 LLM Applications
-Developing applications powered by large language models.
+\</td>
+\<td width="50%" valign="top">
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+### 🧠 LLM Development
+
+Building applications powered by large language models.
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
 ### ⚡ AI Automation
-Exploring intelligent automation and workflows.
 
-</td>
-<td width="50%">
+Exploring intelligent automation and workflow orchestration.
+
+\</td>
+\<td width="50%" valign="top">
 
 ### 🔬 AI Research
-Learning and experimenting with emerging AI technologies.
 
-</td>
-</tr>
-</table>
+Experimenting with emerging AI technologies and ideas.
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Selected Projects
 
 ### CreatorAI — Content Operations Workspace
 
 An AI-powered workspace designed to transform long-form recordings and transcripts into reusable content.
 
-**Tech:** React, TypeScript, FastAPI, Express, Supabase, Ollama.
+**Stack:** React · TypeScript · FastAPI · Express · Supabase · Ollama
 
-[View Repository](https://github.com/haroon-hasan110/Hackcartel_maharashtra_round) · [Live Demo](https://creatorai-rthi.onrender.com/)
-
-### Date Intelligence Engine
-
-A Python-based project that generates date-related information using multiple calendar systems, zodiac information and historical facts.
+\<a href="[https://github.com/haroon-hasan110/Hackcartel_maharashtra_round](https://github.com/haroon-hasan110/Hackcartel_maharashtra_round)">
+\<img src="[https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Repository-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+\<a href="[https://creatorai-rthi.onrender.com/](https://creatorai-rthi.onrender.com/)">
+\<img src="[https://img.shields.io/badge/Live%20Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Live%20Demo-2563EB?style=for-the-badge\&logo=vercel\&logoColor=white)"/>
+\</a>
 
 ### ELIA — Marketing Command Center
 
 An AI-powered marketing orchestration project developed for the Supervity AutoPilot Hackathon.
 
+**Stack:** FastAPI · Next.js · Docker · AI Agents
+
+### Date Intelligence Engine
+
+A Python-based project that generates structured date-related information using multiple calendar systems, zodiac information and historical facts.
+
+**Stack:** Python
+
 ---
 
-## 📊 GitHub Analytics
+## 📈 GitHub Activity
 
-<div align="center">
+\<div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=haroon-hasan110&show_icons=true&theme=default&hide_border=true&rank_icon=github" />
+\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=haroon-hasan110&bg_color=ffffff&color=2563eb&line=2563eb&point=4f46e5&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=haroon-hasan110\&bg_color=ffffff\&color=2563eb\&line=2563eb\&point=4f46e5\&area=true\&hide_border=true)" />
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=haroon-hasan110&theme=default&hide_border=true" />
-
-<br/>
-
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=haroon-hasan110&layout=compact&theme=default&hide_border=true&langs_count=8" />
-
-</div>
+\</div>
 
 ---
 
 ## 🌐 Connect With Me
 
-<div align="center">
+\<div align="center">
 
-<a href="https://github.com/haroon-hasan110">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+\<a href="[https://github.com/haroon-hasan110](https://github.com/haroon-hasan110)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/haroon-hasan-b32b07375/](https://www.linkedin.com/in/haroon-hasan-b32b07375/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://haroon-portfolio-zxqd.vercel.app/](https://haroon-portfolio-zxqd.vercel.app/)"> \<img src="[https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge\&logo=vercel\&logoColor=white)"/> \</a>
 
-<a href="https://www.linkedin.com/in/haroon-hasan-b32b07375/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+\<br/>\<br/>
 
-<a href="https://haroon-portfolio-zxqd.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+**Open to learning, collaborating and building meaningful things.**
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
-
-### Building today. Innovating tomorrow.
+\<div align="center">
 
 *Learn • Build • Experiment • Repeat*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:2563EB,50:4F46E5,100:06B6D4"/>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:1D4ED8,50:4F46E5,100:0891B2](https://capsule-render.vercel.app/api?type=waving\&height=110\&section=footer\&color=0:1D4ED8,50:4F46E5,100:0891B2)"/>
 
-</div>
+\</div>
