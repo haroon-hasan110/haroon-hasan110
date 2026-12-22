@@ -79,40 +79,25 @@ I enjoy experimenting with emerging technologies and turning ideas into practica
 
 ## 🔭 Currently Exploring
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
 
 ### 🤖 Agentic AI
 
 Exploring intelligent agents and multi-agent workflows.
 
-    </td>
-    <td width="50%" valign="top">
 
 ### 🧠 LLM Applications
 
 Developing applications powered by large language models.
 
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
 
 ### ⚡ AI Automation
 
 Exploring intelligent automation and workflows.
 
-    </td>
-    <td width="50%" valign="top">
 
 ### 🔬 AI Research
 
 Learning and experimenting with emerging AI technologies.
-
-    </td>
-  </tr>
-</table>
 
 ---
 
@@ -121,8 +106,6 @@ Learning and experimenting with emerging AI technologies.
 ### CreatorAI — Content Operations Workspace
 
 An AI-powered workspace designed to transform long-form recordings and transcripts into reusable content.
-
-**Tech:** React, TypeScript, FastAPI, Express, Supabase, Ollama.
 
 [Repository](https://github.com/haroon-hasan110/Hackcartel_maharashtra_round) · [Live Demo](https://creatorai-rthi.onrender.com/)
 
@@ -133,14 +116,6 @@ A Python project that generates date-related information using multiple calendar
 ### ELIA — Marketing Command Center
 
 An AI-powered marketing orchestration project developed for the Supervity AutoPilot Hackathon.
-
----
-
-## 📈 GitHub Activity
-
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=haroon-hasan110&amp;bg_color=ffffff&amp;color=2563eb&amp;line=2563eb&amp;point=4f46e5&amp;area=true&amp;hide_border=true" alt="Haroon's GitHub activity graph" />
-</div>
 
 ---
 
